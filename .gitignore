@@ -1,0 +1,24 @@
+# Build directories
+build/
+*.o
+*.a
+*.tmp
+
+# Executables
+voro++
+test_*
+examples/*/
+
+# Generated files
+*.pov
+*.gnu
+*.pl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
